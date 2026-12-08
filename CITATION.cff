@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite it as below."
+title: "CEMAC-QPM: A Multi-Country Semi-Structural Model for Monetary Policy in Central Africa"
+type: software
+authors:
+  - family-names: "Bomba Mbida"
+    given-names: "Frédéric"
+repository-code: "https://github.com/fb26-oss/cemac-qpm"
+keywords:
+  - CEMAC
+  - quarterly projection model
+  - semi-structural model
+  - monetary policy
+  - fiscal policy
+  - RISE toolbox
+  - MATLAB
+version: "C3"
+date-released: "2023-02-23"

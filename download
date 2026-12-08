@@ -1,0 +1,22 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+*.autosave
+
+# Data, estimation and simulation outputs (not distributed)
+*.mat
+*.xlsx
+*.xls
+*.csv
+data/
+
+# RISE generated files
+*_rs_*
+*.rs
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
